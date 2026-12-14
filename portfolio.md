@@ -1,14 +1,12 @@
 ---
 name: GS++ (GameSense++)
-tagline: Un client per Minecraft da 49.000 righe
-description: Client per Minecraft 1.12.2 da 49.000 righe, con 173 moduli, 37 patch al gioco e una GUI costruita sopra PanelStudio. L'ho portato per un anno come main developer, coordinando gli altri contributori. Fermato a fine 2021, con 56 stelle e 15 fork.
-highlight: 49.000 righe · 173 moduli · 37 patch
+tagline: 49.000 righe di Java su una codebase che non era mia
+description: Client per Minecraft 1.12.2 da 49.000 righe, con 173 moduli e 37 patch al gioco, portato per un anno come main developer. Un anno di manutenzione su codice che non era mio, 56 stelle e 15 fork.
+highlight: 49.000 righe · 173 moduli · 1 anno
 stack:
-  - Java
-  - Gradle
-  - Forge
-  - Mixin
-languages: [Java]
+  linguaggi: [Java]
+  devops: [GitHub Actions, Gradle]
+  giochi: [Forge, Mixin, OpenGL]
 types: [game, tool, sicurezza, concorrenza]
 priority: 1
 status: finished
@@ -20,7 +18,7 @@ Il progetto più grande che ho portato a termine: 49.000 righe, un anno di lavor
 
 ## Contesto
 
-GS++ nasce quando GameSense, il client a cui contribuivo già dal novembre 2020, è stato discontinuato. È un client per Minecraft 1.12.2 pensato per i server anarchy: ambienti dove i giocatori stessi programmano i propri client e si sfidano a chi ha fatto la mod migliore.
+GS++ nasce quando GameSense, il client a cui contribuivo già dal novembre 2020, è stato discontinuato. È un client per Minecraft 1.12.2 pensato per i server anarchy (server senza regole, dove ognuno usa il client che vuole): ambienti dove i giocatori stessi programmano i propri client e si sfidano a chi ha fatto la mod migliore.
 
 In pratica: un client è un'estensione che aggiunge funzioni a un programma chiuso, come un plugin molto complesso per un software che non puoi modificare. Non è un gioco, è il software che sta intorno al gioco.
 
@@ -101,6 +99,6 @@ Era anche una competizione. Con altri sviluppatori ci misuravamo su chi scriveva
 
 ## Stato e limiti
 
-Progetto chiuso il 26 dicembre 2021, con licenza GPL-3.0, 56 stelle e 15 fork. Il repository resta come archivio: non è più mantenuto, e richiede Minecraft 1.12.2.
+Progetto chiuso il 26 dicembre 2021, con licenza GPL-3.0, 56 stelle e 15 fork. Il repository resta come archivio, con il lavoro concluso e finito, e richiede Minecraft 1.12.2.
 
 I limiti: è un client per server anarchy, quindi viola le regole di molti server e non è pensato per un uso legittimo in gioco; una parte consistente dell'architettura viene da GameSense e dai progetti che l'hanno preceduta, e nel README i crediti sono elencati per esteso; e non ci sono test automatici, perché la verifica era in gioco.
